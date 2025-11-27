@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+
+}
+.info{
+     display: flex;
+    justify-content: center;
+    align-items: center;  
+    height: 100vh;
+}
+.container1 {
+    display: flex;
+    
+    max-width: 900px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.container1 .car-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ddd;
+}
+.container1 .car-image img {
+    max-width: 100%;
+    height: auto;
+}
+.container1 .car-info {
+    flex: 1;
+    padding: 20px;
+}
+.container1 .car-info h1 {
+    margin-top: 0;
+}
+
+.buy-now-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    border :none;
+    transition: background-color 0.3s ease;
+}
+.buy-now-btn:hover {
+    background-color: #0056b3;
+}

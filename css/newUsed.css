@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: white;
+  color: #ffffff;
+}
+.parent_div {
+  display: flex;
+}
+
+.div1 {
+  width: 20%;
+}
+
+.filter-section {
+  margin-bottom: 20px;
+  background: white;
+  padding: 15px;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.filter-section:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+.filter-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: red;
+}
+.filter-section ul {
+  list-style-type: none;
+  padding: 5px;
+}
+.filter-section li {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  background: darkblue;
+  transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+.filter-section li:hover {
+  font-size: 20px;
+  background: blue;
+  color: yellow;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(255, 204, 0, 0.8);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+h2 {
+  margin-bottom: 10px;
+  color: navy;
+}
+.car-section {
+  display: flex;
+  flex-shrink: 0;
+  gap: 15px;
+  padding: 10px 0;
+}
+.car-card {
+  background: #fff;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 15px;
+  width: 400px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.car-card:hover {
+  transform: scale(1.03);
+  box-shadow: 15px 15px 10px rgba(58, 56, 56, 0.4);
+}
+
+.car-card img {
+  width: 300px;
+  height: 190px;
+  border-radius: 10px;
+}
+
+.rating {
+  color: gold;
+}
+
+.price {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  padding: 8px;
+  background: darkblue;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  font-size: 15px;
+  background: blue;
+  color: yellow;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(255, 204, 0, 0.8);
+}
+p {
+  color: black;
+}
