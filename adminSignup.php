@@ -1,17 +1,9 @@
 <?php
-session_start(); // Start the session
-
-// Check if the user is logged in
-if (!isset($_SESSION['loggedin']) || $_SESSION['loggedin'] !== true) {
-    header("Location:admin.php"); // Redirect to login page
-    exit();
-}
-
-// Include the database connection
+include("auth.php");;
 include 'dbconnect.php';
 
 // Fetch all records from the signup table
-$sql = "SELECT * FROM signups";
+$sql = "SELECT * FROM users";
 $result = $conn->query($sql);
 ?>
 <!DOCTYPE html>
@@ -62,18 +54,18 @@ $result = $conn->query($sql);
                 <th>Email</th>
                 <th>Country</th>
                 <th>Phone</th>
-                <th>Password </th>
+                
             </tr>
         </thead>
         <tbody>
             <?php while ($row = $result->fetch_assoc()): ?>
                 <tr>
              
-                    <td><?php echo htmlspecialchars($row['username']); ?></td>
+                    <td><?php echo htmlspecialchars($row['name']); ?></td>
                     <td><?php echo htmlspecialchars($row['email']); ?></td>
                     <td><?php echo htmlspecialchars($row['country']); ?></td>
                     <td><?php echo htmlspecialchars($row['phone']); ?></td>
-                    <td><?php echo htmlspecialchars($row['password']); ?></td>
+                  
                 </tr>
             <?php endwhile; ?>
         </tbody>

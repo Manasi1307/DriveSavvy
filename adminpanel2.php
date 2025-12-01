@@ -1,3 +1,6 @@
+<?php
+     include("auth.php");;
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -80,7 +83,7 @@
         <div class="card">
             <h3>Signup</h3>
             <p>Manage user accounts, view profiles, and update details.</p>
-            <a href="./adminsign.php">Go to Users details</a>
+            <a href="./adminSignup.php">Go to Users details</a>
         </div>
         <div class="card">
             <h3>Payment Summary</h3>

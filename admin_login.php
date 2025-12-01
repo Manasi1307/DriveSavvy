@@ -1,5 +1,6 @@
 <?php
-session_start(); // Start the session
+     include("auth.php");;
+
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $username = $_POST['username'] ?? '';
